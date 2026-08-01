@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90">
+  <g fill="none" stroke="#d5ae63" stroke-width="2.3" stroke-linecap="round">
+    <path d="M110 10v38"/><path d="M110 19c-16-12-34-9-43 4 14-2 25 3 33 13"/><path d="M110 19c16-12 34-9 43 4-14-2-25 3-33 13"/>
+    <path d="M109 26c-22-10-43-3-50 12 18-5 32 1 43 14"/><path d="M111 26c22-10 43-3 50 12-18-5-32 1-43 14"/>
+    <path d="M110 48c-7 10-12 15-23 20h46c-11-5-16-10-23-20Z"/>
+  </g>
+  <text x="110" y="78" text-anchor="middle" fill="#f7f2e7" font-family="Georgia,serif" font-size="20" letter-spacing="4">NAPHTALI</text>
+  <text x="110" y="89" text-anchor="middle" fill="#d5ae63" font-family="Arial,sans-serif" font-size="8" letter-spacing="5">GROUP</text>
+</svg>
